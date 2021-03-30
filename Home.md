@@ -57,6 +57,7 @@ These guides are probably not exhaustive and should probably be extended
 * [[area.js-(server)]] - Complete
 * [[character.js-(server)]] - Complete except for two methods. `forEachAttacker()` and `regen()` need to be filled in and two others (`attack` and `health`) need to be checked for accuracy. 
 * [[entity.js-(server)]] - Complete, `spawn()` and `despawn()` could probably use more clarification.
+* [[Redis Config]] - Add a password to your Redis setup
 
 Note - Communication between the client and server happens via gameclient.js (client side) which talks to gameserver.js (server side) using the messages and entity types defined in shared/gametypes.js. See [[Messages]].
 
