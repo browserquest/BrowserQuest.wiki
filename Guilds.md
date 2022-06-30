@@ -1,6 +1,6 @@
 To add guilds to browser quest, the following modifications were made…
 
-##Functionnalities
+## Functionnalities
 Now, first things first here is how it works from the player's perspective. Every action of the guild is performed using the chat as a command line interface. Here is the list of commands (the dedicated piece of code is /client/game.js and tagged with `//#cli guilds`) :
 * **create** guildName → the user creates a new guild and joins it (if they have already a guild, they automatically leave it to join the created one);
 * **invite** playerName → the user invites player "playerName" to his/her guild (the user needs to see player playerName for them to receive the invite), the latter needs to answer the invite within 10 minutes using :
@@ -9,7 +9,7 @@ Now, first things first here is how it works from the player's perspective. Ever
 * **leaveguild** → leave your guild. 
 The guilds come with a set of notifications about other member of your guild's actions.
 
-##Implementation and notes
+## Implementation and notes
 
 ### Population
 The guild population is stored and indicated in the population zone (an extra div has been added to index.html) 2 informations :
@@ -91,7 +91,7 @@ Some methods have been altered to send the following messages :
 * `Types.Messages.GUILDACTION.ONLINE`: to the player connecting, which members of the guild are already online;
 * `Types.Messages.GUILDACTION.DISCONNECT`: to the members of the guild, a player disconnected.
 
-####guild.js
+#### guild.js
 On the server side the guilds are more detailed, they contain:
 * a unique id;
 * a name;
