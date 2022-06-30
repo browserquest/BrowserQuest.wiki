@@ -24,7 +24,7 @@ Assign a constant to the entity (in variable `Types.Entities` — attribute `Ent
 * If the armor is created like any other armor — which is not exactly the case here —, it will be called upon [looting](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/game.js#L1057).
 * then the armor worn can condition any action and can be obtained through the call of [Player.getSpriteName()](https://github.com/browserquest/BrowserQuest/blob/79431ce7eaf5cbebca1565e41df44cca6ac8f6f2/client/js/player.js#L67), which, in the case of our example, returns "epigraphist".
 
-###The callback loop… :-S
+### The callback loop… :-S
 * In [client/js/player.js](https://github.com/browserquest/BrowserQuest/blob/master/client/js/player.js):
 create a new event in Player. It will define a variable containing a callback function
 `onEpigraphist: function(callback) {
