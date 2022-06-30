@@ -9,7 +9,21 @@ The Npc class extends class [Character](https://github.com/browserquest/BrowserQ
 * `init`: initialises the npc;
 * `talk`: displays the next sentence associated to the character in the NpcTalk table.
 
-## Potential improvements
-* The class can be modified with a condition for each sequence so that the message of the character changes depending on who asks when (depending on achievements, the worn armor, etc.)
+## Conditional talk
+_(see [scientist](https://github.com/browserquest/BrowserQuest/blob/master/client/js/npc.js#L66) for an example)_
 
+Discourse can [now](5ac5368c4b6217b2e0ecb0950846a823d46338fe) be circonstancial. The default mechanism is providing an array of sentences. For more elaborate speech :
+```json
+[
+  {"text":[/*sentences*/]},
+  {"condition": function(game),
+   "text":[/*sentences*/]},
+  {"condition": function(game),
+   "text":[/*sentences*/]}
+]
+```
+* Each object (except the first, default discussion) has a `"condition"` property (`function(game)` → `boolean`) which decides when to use this discussion and a `"text"` property, which contain the array of lines of the conversation (`[/*sentences*/]`).
+* `name` as the name of the user in npc dialogs
+
+## Potential improvements
 * It could also be modified to provide multilingual support.
