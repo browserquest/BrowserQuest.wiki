@@ -13,12 +13,12 @@ The Npc class extends class [Character](https://github.com/browserquest/BrowserQ
 _(see [scientist](https://github.com/browserquest/BrowserQuest/blob/master/client/js/npc.js#L66) for an example)_
 
 Discourse can [now](5ac5368c4b6217b2e0ecb0950846a823d46338fe) be circonstancial. The default mechanism is providing an array of sentences. For more elaborate speech :
-```json
+```JavaScript
 [
   {"text":[/*sentences*/]},
-  {"condition": function(game),
+  {"condition": function(game){return true},
    "text":[/*sentences*/]},
-  {"condition": function(game),
+  {"condition": function(game){return false},
    "text":[/*sentences*/]}
 ]
 ```
